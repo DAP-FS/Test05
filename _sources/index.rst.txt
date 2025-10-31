@@ -1,0 +1,86 @@
+===============================================================================
+Machine Learning: Remedial Guide 📚
+===============================================================================
+
+A **student-friendly guide** to strengthen understanding of **Machine Learning** 
+fundamentals through simplified concepts, visuals, and guided practice.
+
+-------------------------------------------------------------------------------
+
+.. admonition:: 🎯 Learning Objectives
+   :class: important
+
+   - Understand **Supervised and Unsupervised Learning**
+   - Learn **key evaluation metrics** for model performance
+   - Gain confidence through **hands-on numerical practice**
+
+===============================================================================
+📘 Course Overview
+===============================================================================
+
+**Chapter 1 – Understanding ML Fundamentals**
+   Learn the foundation of Machine Learning with intuitive examples and visual diagrams.  
+   Focus on **classification**, **regression**, **clustering**, and **evaluation metrics**.
+
+**Chapter 2 – Practice Problems**
+   Apply learning with step-by-step **solved problems** based on real exam patterns.  
+   Topics: **Gradient Descent**, **KNN**, **Decision Trees**, **Confusion Matrix**, and more.
+
+**Study Duration:** 2–3 hours per chapter (recommended)
+
+**Designed For:** Undergraduate students needing **remedial or revision support**
+
+-------------------------------------------------------------------------------
+
+.. note::
+   Aligned with **UGC/AICTE Outcome-Based Learning Standards**  
+   Ensures coverage of **Programme Outcomes (POs)** and **Course Outcomes (COs)** 
+   relevant to introductory Machine Learning courses.
+
+===============================================================================
+📖 Contents Navigation
+===============================================================================
+
+.. toctree::
+   :maxdepth: 2
+   :caption: **Chapters**
+   :numbered:
+
+   ML
+   Practice
+
+===============================================================================
+🧭 Quick Reference
+===============================================================================
+
+**Chapter Summary**
+
+**1️⃣ Understanding ML Fundamentals**
+   - Core Learning Areas: Conceptual clarity, intuition, and visualization  
+   - Key Topics: *Classification, Regression, Clustering, Evaluation Metrics*
+
+**2️⃣ Practice Problems**
+   - Core Learning Areas: Numerical solving and algorithm analysis  
+   - Key Topics: *Gradient Descent, KNN, Decision Tree, Confusion Matrix*
+
+-------------------------------------------------------------------------------
+
+.. tip::
+   🧩 **Smart Study Plan**
+   1. Read *Chapter 1* for conceptual foundation  
+   2. Attempt *Chapter 2* problems independently  
+   3. Revise solutions and track weak areas  
+   ⏱️ **Time Required:** 2–3 hours per chapter
+
+===============================================================================
+🔍 Explore
+===============================================================================
+
+:ref:`search` – **Search all topics**  
+:ref:`genindex` – **Browse complete index**
+
+-------------------------------------------------------------------------------
+
+**Version 1.0 | October 2025 | Prepared for Undergraduate Students**
+
+-------------------------------------------------------------------------------
